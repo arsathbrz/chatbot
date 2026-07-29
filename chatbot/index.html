@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zorvexa AI</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Icons -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Background -->
+    <div class="bg-blur"></div>
+
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+
+        <div class="logo">
+            <div class="logo-circle">
+                <i class="fa-solid fa-robot"></i>
+            </div>
+
+            <h2>Zorvexa AI</h2>
+        </div>
+
+        <button class="new-chat" id="newChatBtn">
+            <i class="fa-solid fa-plus"></i>
+            New Chat
+        </button>
+
+        <div class="history-title">
+            Recent Chats
+        </div>
+
+        <div class="chat-history" id="chatHistory">
+        </div>
+
+        <div class="bottom-menu">
+
+            <button id="settingsBtn">
+                <i class="fa-solid fa-gear"></i>
+                Settings
+            </button>
+
+            <button id="clearChatsBtn">
+                <i class="fa-solid fa-trash"></i>
+                Clear Chats
+            </button>
+
+        </div>
+
+    </aside>
+
+    <!-- Main -->
+    <main class="main">
+
+        <!-- Header -->
+        <header>
+
+            <button class="menu-btn" id="menuBtn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <div class="header-title">
+
+                <div class="online-dot"></div>
+
+                <span>Zorvexa AI Assistant</span>
+
+            </div>
+
+        </header>
+
+        <!-- Scrollable area (welcome + chat share one scroll region) -->
+        <div class="content-scroll" id="contentScroll">
+
+            <!-- Welcome -->
+            <section class="welcome" id="welcome">
+
+                <div class="ai-icon">
+                    <i class="fa-solid fa-robot"></i>
+                </div>
+
+                <h1>Hello 👋</h1>
+
+                <h2>I'm Zorvexa AI</h2>
+
+                <p>
+                    Ask anything . 
+                    I can answer coding, college, projects,
+                    maths, daily life and more.
+                </p>
+
+                <div class="suggestions">
+
+                    <button class="suggestion">
+                        INTRO YOUR SELF
+                    </button>
+
+                    <button class="suggestion">
+                        ABOUT ZORVEXA AI
+                    </button>
+
+                    <button class="suggestion">
+                        SEE YOU TOMORROW
+                    </button>
+
+
+                </div>
+
+            </section>
+
+            <!-- Chat Area -->
+            <section class="chat-area" id="chatArea">
+
+                <!-- AI Message -->
+
+                <div class="message ai">
+
+                    <div class="avatar ai-avatar">
+                        <i class="fa-solid fa-robot"></i>
+                    </div>
+
+                    <div class="bubble">
+
+                        <div class="name">
+                            Zorvexa AI
+                        </div>
+
+                        <div class="text">
+                            Hello 👋
+                            <br>
+                            Ask me anything...
+                        </div>
+
+                        
+                    </div>
+
+                </div>
+
+            </section>
+
+        </div>
+
+        <!-- Typing -->
+        <div class="typing" id="typing">
+
+            <div class="avatar ai-avatar">
+                <i class="fa-solid fa-robot"></i>
+            </div>
+
+            <div class="typing-box">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </div>
+
+        </div>
+
+        <!-- Input -->
+        <footer>
+
+            <div class="input-box">
+
+                <button id="attachBtn">
+                    <i class="fa-solid fa-paperclip"></i>
+                </button>
+
+                <input
+                    type="text"
+                    id="userInput"
+                    placeholder="Type your message...">
+
+                <button id="voiceBtn">
+                    <i class="fa-solid fa-microphone"></i>
+                </button>
+
+                <button id="sendBtn">
+                    <i class="fa-solid fa-paper-plane"></i>
+                </button>
+
+            </div>
+
+        </footer>
+
+    </main>
+
+    <!-- Settings Modal -->
+    <div class="modal-overlay" id="settingsModal">
+        <div class="modal-box">
+            <h3>Settings</h3>
+
+            <div class="modal-field">
+                <label for="responseLength">Reply length</label>
+                <select id="responseLength">
+                    <option value="short">Short</option>
+                    <option value="normal">Normal (default)</option>
+                    <option value="detailed">Detailed</option>
+                </select>
+            </div>
+
+            <div class="modal-field modal-toggle">
+                <label for="enterToSend">Send message with Enter key</label>
+                <input type="checkbox" id="enterToSend">
+            </div>
+
+            <div class="modal-actions">
+                <button class="modal-reset" id="resetSettingsBtn">Reset to Default</button>
+                <button class="modal-close" id="closeSettingsBtn">Cancel</button>
+                <button class="modal-save" id="saveSettingsBtn">Save</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- JS -->
+
+    <script src="script.js"></script>
+
+</body>
+</html>
